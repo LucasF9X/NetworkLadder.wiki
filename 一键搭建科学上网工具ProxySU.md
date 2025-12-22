@@ -157,7 +157,7 @@ SSR模板库只有SSR+TLS+Caddy，需要域名，第一次购买域名，可以�
 
 **演示2：以搭建v2ray为例，选中v2ray模板库。**
 
-![](https://cdn.jsdelivr.net/gh/Alvin9999-newpac/pac2/softimag/ssr0908-4.png)
+![](https://cdn.jsdelivr.net/gh/Alvin9999-newpac/pac2/softimag/ssr0908-4-1.png)
 
 注意：ProxySU-v2.5.7版本，就算没有域名，在界面上也需要填写1个邮箱，可以是真实的，也可以随便填写1个，比如123456@gmail.com  不然软件无法正常运行。
 
