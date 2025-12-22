@@ -62,19 +62,19 @@ AppleID软件兑换码：如果下载付费软件，可以在淘宝或拼多多�
 
 1.手机打开AppStore，使用新注册的AppleId登陆
 
-![](https://cdn.jsdelivr.net/gh/Alvin9999-newpac/pac2/softimag/apple7.PNG)
+![](https://cdn.jsdelivr.net/gh/Alvin9999-newpac/pac2/softimag/apple7.png)
 
 2.输入手机验证码验证
 
-![](https://cdn.jsdelivr.net/gh/Alvin9999-newpac/pac2/softimag/apple8.PNG)
+![](https://cdn.jsdelivr.net/gh/Alvin9999-newpac/pac2/softimag/apple8.png)
 
 3.在弹出来的弹框中，选择检查
 
-![](https://cdn.jsdelivr.net/gh/Alvin9999-newpac/pac2/softimag/apple9.PNG)
+![](https://cdn.jsdelivr.net/gh/Alvin9999-newpac/pac2/softimag/apple9.png)
 
 4.在下一个页面中，打开同意条款与条件选项开关
 
-![](https://cdn.jsdelivr.net/gh/Alvin9999-newpac/pac2/softimag/apple10.PNG)
+![](https://cdn.jsdelivr.net/gh/Alvin9999-newpac/pac2/softimag/apple10.png)
 
 5.注意在该页面中，如果没有付款的需求，千万不要选择付款方式，否则会无法消除选项，需要退出再登录才能消除。
 
@@ -82,11 +82,11 @@ AppleID软件兑换码：如果下载付费软件，可以在淘宝或拼多多�
 
 填完后点击右上角的下一页。
 
-![](https://cdn.jsdelivr.net/gh/Alvin9999-newpac/pac2/softimag/apple11.PNG)
+![](https://cdn.jsdelivr.net/gh/Alvin9999-newpac/pac2/softimag/apple11.png)
 
 6.注册完成。
 
-![](https://cdn.jsdelivr.net/gh/Alvin9999-newpac/pac2/softimag/apple12.PNG)
+![](https://cdn.jsdelivr.net/gh/Alvin9999-newpac/pac2/softimag/apple12.png)
 
 原文地址：https://oneclick.earth/help/appleid.html
 
