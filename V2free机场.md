@@ -22,7 +22,7 @@
 
 **先充值，然后购买相应的套餐，获取节点信息，复制节点或者订阅节点地址即可。**
 
-![](https://cdn.jsdelivr.net/gh/Alvin9999-newpac/pac2/softimag/v2free0.png)
+![](https://cdn.jsdelivr.net/gh/Alvin9999-newpac/pac2/softimag/v2free4.png)
 
 **点击“充值余额”进行充值，充值方式：微信、支付宝、paypal和数字货币。**
 
