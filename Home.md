@@ -5,7 +5,7 @@
 
 谷歌翻墙浏览器高内核版、Supermium翻墙浏览器和火狐翻墙浏览器是永久免费翻墙软件。免安装，无需设置，解压后使用，一键启动。稳定、流畅、高速、不限流量，长期更新。除了windows系统使用的软件以外，还有Mac、Linux、iOS、安卓系统使用的免费翻墙软件以及直翻网址。
 
-![](https://github.com/Alvin9999-newpac/pac2/blob/main/softimag/logo.jpg)
+![](https://cdn.jsdelivr.net/gh/Alvin9999-newpac/pac2/softimag/logo.jpg)
 
 **🔹介绍**：Clash.Meta、Xray、Hysteria、Singbox、Naiveproxy、Hysteria2、Juicity、Mieru、ShadowQuic、Quick 等翻墙工具适用于 Windows 操作系统（Win7、Win8、Win10、Win11）。软件采用 7z 压缩格式，如遇解压失败，请使用 [7z 解压软件](https://sparanoid.com/lab/7z/) 进行解压。
 
