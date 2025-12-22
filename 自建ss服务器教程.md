@@ -301,7 +301,7 @@ iOS：[没有美区AppleID的翻墙教程](https://github.com/Alvin9999-newpac-n
 
 **有了账号后，打开SSR客户端，填上信息，这里以windows版的SSR客户端为例子**：
 
-![](https://cdn.jsdelivr.net/gh/Alvin9999-newpac/PAC/demo/42.PNG)
+![](https://cdn.jsdelivr.net/gh/Alvin9999-newpac/pac2/softimag/13.png)
 
 在对应的位置，填上服务器ip、服务器端口、密码、加密方式、协议和混淆。
 
