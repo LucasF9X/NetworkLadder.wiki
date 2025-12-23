@@ -3,7 +3,7 @@
 | **备用网址**                                                                  | **说明**                            |
 |---------------------------------------------------------------------------|-------------------------------------|
 | [https://2github.com/Alvin9999-newpac/fanqiang/wiki/YouTube镜像](https://2github.com/Alvin9999-newpac/fanqiang/wiki/YouTube镜像) | GitHub镜像，仅限大陆地区访问        |
-| [https://gitlab.com/zhifan999/fq/-/wikis/YouTube镜像](https://gitlab.com/zhifan999/fq/-/wikis/YouTube镜像) | 国内访问GitLab，建议保存           |
+| [https://gitlab.com/zhifan999/fq/-/wikis/YouTube镜像](https://gitlab.com/zhifan999/fq/-/wikis/YouTube镜像) | GitLab 网站，建议保存           |
 | [https://s3.dualstack.us-west-2.amazonaws.com/zhifan2/youtube.html](s3.dualstack.us-west-2.amazonaws.com/zhifan2/youtube.html)                               |Free Air  |                          
                   
 
