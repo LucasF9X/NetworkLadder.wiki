@@ -63,7 +63,7 @@
 
 
 **北京时间 2025 年 12 月 24 日**：
-- 很遗憾Alvin999 GitHub账号被屏蔽，申诉未能成功，启用GitHub新账号[Alvin9999-newpac](https://github.com/Alvin9999-newpac/fanqiang/wiki)。请多收藏一些备用网站，以备不时之需。
+- 很遗憾，Alvin999 GitHub账号已被屏蔽，申诉未果。现已启用新的GitHub账号[Alvin9999-newpac](https://github.com/Alvin9999-newpac/fanqiang/wiki)。请多收藏一些备用网站，以备不时之需。为了确保顺利访问，建议大家多收藏一些备用网站，以防万一。特别是请务必收藏与Free Air相关的网站。Free Air相关网站为自建平台，独立于GitHub和GitLab等主流平台，因此不存在账号被封禁的风险。尽管可能会面临防火墙封禁，但只要您的网络能够翻墙，依然可以访问这些网站，获取最新的软件版本。
 - 大多数图片已恢复，如果还有影响使用的图片请告知。
 
 **北京时间 2025 年 12 月 12 日**：
