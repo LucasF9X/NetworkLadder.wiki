@@ -61,8 +61,6 @@
 
 | 备用网址 | 描述 |
 |---------------------|-------------------------------------------|
-| 备用网址 | 描述 |
-|---------------------|-------------------------------------------|
 | [https://alvin9999.com/v2ray免费账号](https://alvin9999.com/v2ray免费账号) |Free Air官网，长久地址，建议保存，如果被墙请翻墙打开|  
 | [https://s3.dualstack.us-west-2.amazonaws.com/zhifan2/v2ray.html](https://s3.dualstack.us-west-2.amazonaws.com/zhifan2/v2ray.html)         | Free Air，建议保存|    
 | [https://jj5.xyz/v2ray免费账号](https://jj5.xyz/v2ray免费账号)         | Free Air，仅限IPV6网络访问|     
