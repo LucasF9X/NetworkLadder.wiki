@@ -62,8 +62,6 @@
 
 | 备用网址 | 描述 |
 |---------------------|-------------------------------------------|
-| 备用网址 | 描述 |
-|---------------------|-------------------------------------------|
 | [https://alvin9999.com/ss免费账号](https://alvin9999.com/ss免费账号) |Free Air官网，长久地址，建议保存，如果被墙请翻墙打开|  
 | [https://s3.dualstack.us-west-2.amazonaws.com/zhifan2/ss.html](https://s3.dualstack.us-west-2.amazonaws.com/zhifan2/ss.html)         | Free Air，建议保存|    
 | [https://jj5.xyz/ss免费账号](https://jj5.xyz/ss免费账号)         | Free Air，仅限IPV6网络访问|     
