@@ -28,18 +28,21 @@
 
 以https://www.clipto.com/zh-TW/media-downloader/youtube-downloader?via=ytb 为例
 
-
 ![](https://cdn.jsdelivr.net/gh/Alvin9999-newpac/pac2/softimag/ytb-download1.png)
+
+在输入框粘贴想下载的youtube视频的地址
 
 ![](https://cdn.jsdelivr.net/gh/Alvin9999-newpac/pac2/softimag/ytb-download2.png)
 
 ![](https://cdn.jsdelivr.net/gh/Alvin9999-newpac/pac2/softimag/ytb-download3.png)
 
+选择视频清晰度
+
 ![](https://cdn.jsdelivr.net/gh/Alvin9999-newpac/pac2/softimag/ytb-download4.png)
 
 ![](https://cdn.jsdelivr.net/gh/Alvin9999-newpac/pac2/softimag/ytb-download5.png)
 
-
+点击下载
 
 ***
 
