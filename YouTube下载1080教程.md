@@ -40,7 +40,7 @@
 
 ![](https://cdn.jsdelivr.net/gh/Alvin9999-newpac/pac2/softimag/ytb-download5.png)
 
-点击下载
+点击下载，刚开始可能需要等待几分钟才会有速度
 
 ***
 
