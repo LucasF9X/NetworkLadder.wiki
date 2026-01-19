@@ -26,11 +26,18 @@
 
 复制视频URL地址，粘贴到转换栏里
 
-![](https://cdn.jsdelivr.net/gh/Alvin9999-newpac/pac2/softimag/ytb1.png)
+以https://www.clipto.com/zh-TW/media-downloader/youtube-downloader?via=ytb 为例
 
-选择视频清晰度点击download下载
 
-![](https://cdn.jsdelivr.net/gh/Alvin9999-newpac/pac2/softimag/ytb2.png)
+![](https://cdn.jsdelivr.net/gh/Alvin9999-newpac/pac2/softimag/ytb-download1.png)
+
+![](https://cdn.jsdelivr.net/gh/Alvin9999-newpac/pac2/softimag/ytb-download2.png)
+
+![](https://cdn.jsdelivr.net/gh/Alvin9999-newpac/pac2/softimag/ytb-download3.png)
+
+![](https://cdn.jsdelivr.net/gh/Alvin9999-newpac/pac2/softimag/ytb-download4.png)
+
+
 
 ***
 
