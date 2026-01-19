@@ -10,11 +10,11 @@
 
 翻墙打开视频转换网站：
 
-网站1：https://en.loader.to/1/1080p-video-downloader.html  （视频质量最高设置为1440p）
+网站1：https://v1.yt1s.biz/youtube-to-mp4/  （视频质量最高设置为1080p）
 
-网站2：https://ssyoutube.online/en1/  （视频质量最高设置为4k）
+网站2：https://en.loader.to/1/1080p-video-downloader.html  （视频质量最高设置为1440p）
 
-网站3：https://v1.yt1s.biz/youtube-to-mp4/  （视频质量最高设置为1080p）
+网站3：https://ssyoutube.online/en1/  （视频质量最高设置为4k）
 
 网站4：https://youtube4kdownloader.com  （视频质量最高设置为4k）
 
