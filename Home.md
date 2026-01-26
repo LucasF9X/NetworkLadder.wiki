@@ -46,11 +46,11 @@
 
 | 网址                                             | 说明                          |
 |--------------------------------------------------|-------------------------------|              
+| [https://3github.com/Alvin9999-newpac/fanqiang/wiki](https://3github.com/Alvin9999-newpac/fanqiang/wiki) | GitHub镜像，仅限大陆地区访问 |  
+| [https://gitlab.com/zhifan999/fq/-/wikis](https://gitlab.com/zhifan999/fq/-/wikis)         | GitLab 网站，建议保存                      | 
 | [https://alvin9999.com](https://alvin9999.com) |Free Air官网，独立站点，长久地址，建议保存，如果被墙请翻墙打开|  
 | [https://s3.dualstack.us-west-2.amazonaws.com/zhifan2/wiki.html](https://s3.dualstack.us-west-2.amazonaws.com/zhifan2/wiki.html)         | Free Air镜像，建议保存|    
 | [https://jj5.xyz](https://jj5.xyz)         | Free Air镜像，仅限IPV6网络访问|     
-| [https://gitlab.com/zhifan999/fq/-/wikis](https://gitlab.com/zhifan999/fq/-/wikis)         | GitLab 网站，建议保存                      | 
-| [https://3github.com/Alvin9999-newpac/fanqiang/wiki](https://3github.com/Alvin9999-newpac/fanqiang/wiki) | GitHub镜像，仅限大陆地区访问 |  
 
 ***
 
