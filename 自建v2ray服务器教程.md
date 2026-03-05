@@ -311,6 +311,8 @@ wget -O xray-plus.sh https://raw.githubusercontent.com/Alvin9999-newpac/Xray-Plu
 curl -fsSL -o xray-plus.sh https://raw.githubusercontent.com/Alvin9999-newpac/Xray-Plus/main/xray-plus.sh && chmod +x xray-plus.sh && bash xray-plus.sh
 ```
 
+自动生成6个节点（VLESS-xhttp-Reality-enc、VLESS-xhttp-Reality、VLESS-tcp-Reality、VLESS-xhttp-enc、VLESS-ws-enc、VMess-ws），支持后量子加密
+
 ***
 
 
