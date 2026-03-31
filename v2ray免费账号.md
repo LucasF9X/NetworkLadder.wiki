@@ -79,7 +79,7 @@
 
 | 节点参数               | 参数值                              |
 |--------------------|-----------------------------------|
-| Address（地址）    | 195.154.56.101|
+| Address（地址）    | 62.210.24.143|
 | Port（端口）       | 32202|
 | UUID（用户ID）     | 28148be2-61a7-4f36-8adb-030cc9f82bd0  |
 | encryption（加密方式）| none                           |
@@ -96,7 +96,7 @@
 **节点1（vless）一键导入链接**
 
 ```bash
-vless://28148be2-61a7-4f36-8adb-030cc9f82bd0@195.154.56.101:32202?encryption=none&security=reality&sni=www.amazon.com&fp=chrome&pbk=bGe_-nAtOq6_w_2mv6pcmD8RzJP65Tti-vyMP2hAwDc&sid=f57d8f26&type=xhttp&path=%2FG3EEoH63#VLESS-xhttp-Reality-Vision
+vless://28148be2-61a7-4f36-8adb-030cc9f82bd0@62.210.24.143:32202?encryption=none&security=reality&sni=www.amazon.com&fp=chrome&pbk=bGe_-nAtOq6_w_2mv6pcmD8RzJP65Tti-vyMP2hAwDc&sid=f57d8f26&type=xhttp&path=%2FG3EEoH63#VLESS-xhttp-Reality-Vision
 ```
 
 
