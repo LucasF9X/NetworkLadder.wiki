@@ -90,7 +90,7 @@ ssr://c3NyMi43NjI5ODgueHl6OjMzMzM2OmF1dGhfY2hhaW5fYTpjaGFjaGEyMC1pZXRmOnRsczEuMl
 
 | 节点  | 地址         | 端口  | 密码             | 加密方式        |
 |-------|--------------|-------|------------------|-----------------|
-| ipv6 节点  | 2a14:7584:d118::a | 11111| alvin9999.com  | aes-256-gcm     |
+| ipv6 节点  | 2a14:7584:d118::a | 11111| github.com/Alvin9999-newpac/fanqiang | aes-256-gcm     |
 
 
 **SS链接**
