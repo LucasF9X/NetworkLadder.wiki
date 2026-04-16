@@ -150,14 +150,13 @@ VPS推荐：
 
 **客户端下载链接**：
 
-| 平台     | 客户端         | 最新版下载链接                                                                                                                                         | 镜像下载链接                                                                                                                                               |
-| -------- | -------------- | ------------------------------------------------------------------------------------------------------------------------------------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Windows  | ShadowsocksR   | [GitHub 最新版](https://github.com/shadowsocksr-backup/shadowsocksr-csharp/releases)                                                             | [GitHub 镜像](https://jgithub.xyz/shadowsocksr-backup/shadowsocksr-csharp/releases)                                                                 |
-| Windows  | Shadowsocks    | [GitHub 最新版](https://github.com/shadowsocks/shadowsocks-windows/releases)                                                                     
-| [GitHub 镜像](https://jgithub.xyz/shadowsocks/shadowsocks-windows/releases)                                                                         |                                                                                 
-| macOS    | ShadowsocksR   | [GitHub 最新版](https://github.com/shadowsocksr-backup/ShadowsocksX-NG/releases)                                                                 | [GitHub 镜像](https://jgithub.xyz/shadowsocksr-backup/ShadowsocksX-NG/releases)                                                                     |
-| Linux    | Shadowsocks-Qt5 | [GitHub 最新版](https://github.com/shadowsocks/shadowsocks-qt5/releases)                                                                         | [GitHub 镜像](https://jgithub.xyz/shadowsocks/shadowsocks-qt5/releases)                                                                              |
-| Android  | ShadowsocksR   | [GitHub 最新版](https://github.com/shadowsocksr-backup/shadowsocksr-android/releases)                                                            | [GitHub 镜像](https://jgithub.xyz/shadowsocksr-backup/shadowsocksr-android/releases)                                                                |
+| 平台    | 客户端          | 最新版下载链接                                                                       | 镜像下载链接                                                                          |
+| ------- | --------------- | ------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------- |
+| Windows | ShadowsocksR    | [GitHub 最新版](https://github.com/shadowsocksr-backup/shadowsocksr-csharp/releases) | [GitHub 镜像](https://jgithub.xyz/shadowsocksr-backup/shadowsocksr-csharp/releases)   |
+| Windows | Shadowsocks     | [GitHub 最新版](https://github.com/shadowsocks/shadowsocks-windows/releases)         | [GitHub 镜像](https://jgithub.xyz/shadowsocks/shadowsocks-windows/releases)           |
+| macOS   | ShadowsocksR    | [GitHub 最新版](https://github.com/shadowsocksr-backup/ShadowsocksX-NG/releases)     | [GitHub 镜像](https://jgithub.xyz/shadowsocksr-backup/ShadowsocksX-NG/releases)       |
+| Linux   | Shadowsocks-Qt5 | [GitHub 最新版](https://github.com/shadowsocks/shadowsocks-qt5/releases)             | [GitHub 镜像](https://jgithub.xyz/shadowsocks/shadowsocks-qt5/releases)               |
+| Android | ShadowsocksR    | [GitHub 最新版](https://github.com/shadowsocksr-backup/shadowsocksr-android/releases)| [GitHub 镜像](https://jgithub.xyz/shadowsocksr-backup/shadowsocksr-android/releases)  |                                                           |
 
 
 - **iOS**：
