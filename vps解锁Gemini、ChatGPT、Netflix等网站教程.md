@@ -40,7 +40,7 @@ vultr实际上是折算成小时来计费的，比如服务器是5美元1个月�
 
 **账号充值如图**：
 
-![](https://cdn.jsdelivr.net/gh/Alvin9999-newpac/pac2/softimag/vultr2026-10.PNG)
+![](https://cdn.jsdelivr.net/gh/Alvin9999-newpac/pac2/softimag/vultr2026-12.PNG)
 
 依次点击Dashboard——Personal Org——Make a payment
 
