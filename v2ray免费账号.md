@@ -98,7 +98,7 @@
 **节点1（vless）一键导入链接**
 
 ```bash
-vless://4e9a2de3-4193-49a9-b7fb-b5fff8479904@vless.453074.xyz:60277?encryption=none&security=reality&sni=www.lovelive-anime.jp&fp=chrome&pbk=o2mKhGNfc7h3XaxZgmmAWHnWs5FdwciNPoSFMOh2wng&sid=cd0bbb9f&type=xhttp&path=%2FYplI82oo#VLESS-xhttp-Reality-Vision
+vless://4e9a2de3-4193-49a9-b7fb-b5fff8479904@[2001:bc8:32d7:302::10]:60277?encryption=none&security=reality&sni=www.lovelive-anime.jp&fp=chrome&pbk=o2mKhGNfc7h3XaxZgmmAWHnWs5FdwciNPoSFMOh2wng&sid=cd0bbb9f&type=xhttp&path=%2FYplI82oo#VLESS-xhttp-Reality-Vision
 ```
 
 
@@ -138,7 +138,7 @@ vmess://ew0KICAidiI6ICIyIiwNCiAgInBzIjogInZtZXNzLXdzLWlwdjYiLA0KICAiYWRkIjogIjJh
 
 | 节点参数               | 参数值                              |
 |--------------------|-----------------------------------|
-| Address（地址）    | hy2.453074.xyz|
+| Address（地址）    | 2001:bc8:32d7:302::10|
 | Port（端口）       | 43115|
 | Password（密码）     | github.com/Alvin9999-newpac/fanqiang |
 | TLS（传输层安全）   | tls                           |
@@ -150,7 +150,7 @@ vmess://ew0KICAidiI6ICIyIiwNCiAgInBzIjogInZtZXNzLXdzLWlwdjYiLA0KICAiYWRkIjogIjJh
 **节点3（hysteria2）一键导入链接**
 
 ```bash
-hysteria2://github.com%2FAlvin9999-newpac%2Ffanqiang@hy2.453074.xyz:43115?sni=www.microsoft.com&insecure=1#hysteria2%E8%8A%82%E7%82%B9
+hysteria2://github.com%2FAlvin9999-newpac%2Ffanqiang@[2001:bc8:32d7:302::10]:43115?sni=www.microsoft.com&insecure=1#hysteria2%E8%8A%82%E7%82%B9
 ```
 
 **如果想搭建自己的v2ray节点，参考[自建v2ray服务器教程](https://github.com/Alvin9999-newpac/fanqiang/wiki/%E8%87%AA%E5%BB%BAv2ray%E6%9C%8D%E5%8A%A1%E5%99%A8%E6%95%99%E7%A8%8B) （共18个节点） 。也可以考虑[付费v2ray账号](https://github.com/Alvin9999-newpac/fanqiang/wiki/V2free%E6%9C%BA%E5%9C%BA) ,2020年开始已稳定运行5年。**
