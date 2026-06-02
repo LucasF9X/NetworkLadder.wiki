@@ -139,7 +139,7 @@ vmess://ew0KICAidiI6ICIyIiwNCiAgInBzIjogInZtZXNzLXdzLWlwdjYiLA0KICAiYWRkIjogIjJh
 | Port（端口）       | 64772|
 | Password（密码）     | github.com/Alvin9999-newpac/fanqiang |
 | TLS（传输层安全）   | tls                           |
-| SNI (serverName)   | www.microsoft.com               |
+| SNI (serverName)   | bing.com               |
 | Alpn | h3                            |
 | AllowInsecure （跳过证书验证） | true|
 
