@@ -111,9 +111,9 @@ ss://YWVzLTI1Ni1nY206Z2l0aHViLmNvbS9BbHZpbjk5OTktbmV3cGFjL2ZhbnFpYW5n@[2a02:6ea0
 | Port（端口）       | 18066|
 | Password（密码）     | github.com/Alvin9999-newpac/fanqiang |
 | TLS（传输层安全）   | tls                           |
-| SNI (serverName)   | bing.com               |
+| SNI (serverName)   |    hy2.313186.xyz           |
 | Alpn | h3                            |
-| AllowInsecure （跳过证书验证） | true|
+| AllowInsecure （跳过证书验证） | false|
 
 
 **节点3（hysteria2）一键导入链接**
