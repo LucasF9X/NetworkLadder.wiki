@@ -133,16 +133,16 @@ vmess://ew0KICAidiI6ICIyIiwNCiAgInBzIjogInZtZXNzLXdzLWlwdjYiLA0KICAiYWRkIjogIjJh
 （使用hysteria2节点，需支持hysteria2协议的客户端，windows使用最新版v2rayN客户端，安卓手机使用v2rayNG/hiddify-android，苹果手机使用[Streisand或V2box或shadowrocket](https://github.com/Alvin9999-newpac/fanqiang/wiki/%E8%8B%B9%E6%9E%9C%E6%89%8B%E6%9C%BA%E7%BF%BB%E5%A2%99%E8%BD%AF%E4%BB%B6)，Mac使用v2rayN/hiddify-mac客户端，Linux使用v2rayN/hiddify-linux客户端）
 
 
+
 | 节点参数               | 参数值                              |
 |--------------------|-----------------------------------|
 | Address（地址）    | hy2.313186.xyz|
 | Port（端口）       | 18066|
 | Password（密码）     | github.com/Alvin9999-newpac/fanqiang |
 | TLS（传输层安全）   | tls                           |
-| SNI (serverName)   | bing.com               |
+| SNI (serverName)   |    hy2.313186.xyz           |
 | Alpn | h3                            |
-| AllowInsecure （跳过证书验证） | true|
-
+| AllowInsecure （跳过证书验证） | false|
 
 **节点3（hysteria2）一键导入链接**
 
