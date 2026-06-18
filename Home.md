@@ -59,15 +59,15 @@
 
 **🔔 近期重要更新提醒**
 
-**北京时间 2026 年 5 月 15 日**：
-- 更新Chrome 148 集合版，更新浏览器内核到Chrome 148，更新clash.meta、hysteria2、sing-box、naiveproxy、mieru、shadowquic工具至最新版。
-- 更新Chrome 135 集合版，更新浏览器内核到Chrome 147，更新clash.meta、hysteria2、sing-box、naiveproxy、mieru、shadowquic工具至最新版。
-- 更新Chrome 109 集合版，更新clash.meta、sing-box、 hysteria2、mieru工具至最新版。
-- 更新Chrome 148 Quick版，更新浏览器内核到Chrome 148，更新quick工具至最新版。
-- 更新Chrome 135 Quick版，更新quick工具至最新版。
-- 更新Chrome 109 Quick版，更新quick工具至最新版。
-- 更新 Supermium 126 集合版，更新clash.meta、sing-box、hysteria2、mieru工具至最新版。
-- 更新 Firefox 142 高内核集合版，更新clash.meta、sing-box、hysteria2、mieru工具至最新版。
+**北京时间 2026 年 6 月 16 日**：
+- 更新Chrome 149 集合版，更新浏览器内核到Chrome 149，更新clash.meta、hysteria2、sing-box、naiveproxy、mieru、shadowquic工具至最新版，更新ip更新地址。
+- 更新Chrome 135 集合版，更新clash.meta、hysteria2、sing-box、naiveproxy、mieru、shadowquic工具至最新版，更新ip更新地址。
+- 更新Chrome 109 集合版，更新clash.meta、sing-box、 hysteria2、mieru工具至最新版，更新ip更新地址。
+- 更新Chrome 149 Quick版，更新浏览器内核到Chrome 149，更新quick工具至最新版，更新ip更新地址。
+- 更新Chrome 135 Quick版，更新quick工具至最新版，更新ip更新地址。
+- 更新Chrome 109 Quick版，更新quick工具至最新版，更新ip更新地址。
+- 更新 Supermium 126 集合版，更新clash.meta、sing-box、hysteria2、mieru工具至最新版，更新ip更新地址。
+- 更新 Firefox 142 高内核集合版，更新clash.meta、sing-box、hysteria2、mieru工具至最新版，更新ip更新地址。
 - Alvin999 GitHub账号已被屏蔽，其它网站不受影响。请多收藏一些备用网站，以备不时之需。
 
 ---
@@ -75,16 +75,26 @@
 <details>
     <summary>历史更新 history（点击即可展开或收起）</summary>
 
+    - 北京时间 2026 年 5 月 15 日：
+        - 更新Chrome 148 集合版，更新浏览器内核到Chrome 148，更新clash.meta、hysteria2、sing-box、naiveproxy、mieru、shadowquic工具至最新版。
+        - 更新Chrome 135 集合版，更新clash.meta、hysteria2、sing-box、naiveproxy、mieru、shadowquic工具至最新版。
+        - 更新Chrome 109 集合版，更新clash.meta、sing-box、 hysteria2、mieru工具至最新版。
+        - 更新Chrome 148 Quick版，更新浏览器内核到Chrome 148，更新quick工具至最新版。
+        - 更新Chrome 135 Quick版，更新quick工具至最新版。
+        - 更新Chrome 109 Quick版，更新quick工具至最新版。
+        - 更新 Supermium 126 集合版，更新clash.meta、sing-box、hysteria2、mieru工具至最新版。
+        - 更新 Firefox 142 高内核集合版，更新clash.meta、sing-box、hysteria2、mieru工具至最新版。
+
+
     - 北京时间 2026 年 4 月 12 日：
         - 更新Chrome 147 集合版，更新浏览器内核到Chrome 147，更新clash.meta、xray、hysteria2、sing-box、naiveproxy、mieru工具至最新版。
-        - 更新Chrome 135 集合版，更新浏览器内核到Chrome 147，更新clash.meta、xray、hysteria2、sing-box、naiveproxy、mieru工具至最新版。
+        - 更新Chrome 135 集合版，更新clash.meta、xray、hysteria2、sing-box、naiveproxy、mieru工具至最新版。
         - 更新Chrome 109 集合版，更新clash.meta、xray、sing-box工具至最新版，重新编译hysteria2、mieru工具提高对win7系统的兼容性，增加juicity工具。
         - 更新Chrome 147 Quick版，更新浏览器内核到Chrome 147，更新quick工具至最新版。
         - 更新Chrome 135 Quick版，更新quick工具至最新版。
         - 更新Chrome 109 Quick版，更新quick工具至最新版。
         - 更新 Supermium 126 集合版，更新clash.meta、xray、sing-box工具至最新版，重新编译hysteria2、mieru工具提高对win7系统的兼容性，增加juicity工具。
         - 更新 Firefox 142 高内核集合版，更新clash.meta、xray、sing-box工具至最新版，重新编译hysteria2、mieru工具提高对win7系统的兼容性，增加juicity工具。
-        - Alvin999 GitHub账号已被屏蔽，其它网站不受影响。请多收藏一些备用网站，以备不时之需。
 
 
     - 北京时间 2026 年 3 月 22 日：
@@ -97,15 +107,6 @@
         - 更新 Supermium 126 集合版，更新clash.meta、sing-box工具至最新版。
         - 更新 Firefox 142 高内核集合版，更新clash.meta、sing-box工具至最新版。
 
-    - 北京时间 2026 年 3 月 1 日：
-        - 更新Chrome 145 集合版，更新浏览器内核到Chrome 145，更新clash.meta、xray、sing-box、mieru、shadowquic工具至最新版，增加CMD备用命令，解决个别系统打开出现闪退问题，更新部分YouTube频道失效网址。
-        - 更新Chrome 135 集合版，更新clash.meta、xray、sing-box、mieru、shadowquic工具至最新版，增加CMD备用命令，解决个别系统打开出现闪退问题，更新部分YouTube频道失效网址。
-        - 更新Chrome 109 集合版，更新clash.meta、xray、sing-box工具至最新版，增加CMD备用命令，解决个别系统打开出现闪退问题，更新部分YouTube频道失效网址。
-        - 更新Chrome 145 Quick版，更新浏览器内核到Chrome 145，更新quick工具至最新版，增加CMD备用命令，解决个别系统打开出现闪退问题。
-        - 更新Chrome 135 Quick版，更新quick工具至最新版，增加CMD备用命令，解决个别系统打开出现闪退问题。
-        - 更新Chrome 109 Quick版，更新quick工具至最新版，增加CMD备用命令，解决个别系统打开出现闪退问题。
-        - 更新 Supermium 126 集合版，更新clash.meta、xray、sing-box工具至最新版，增加CMD备用命令，解决个别系统打开出现闪退问题，更新部分YouTube频道失效网址。
-        - 更新 Firefox 142 高内核集合版，更新clash.meta、xray、sing-box工具至最新版，增加CMD备用命令，解决个别系统打开出现闪退问题，更新部分YouTube频道失效网址。
 
 
     - ......
