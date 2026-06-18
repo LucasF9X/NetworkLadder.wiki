@@ -59,7 +59,7 @@
 
 **🔔 近期重要更新提醒**
 
-**北京时间 2026 年 6 月 16 日**：
+**北京时间 2026 年 6 月 18 日**：
 - 更新Chrome 149 集合版，更新浏览器内核到Chrome 149，更新clash.meta、hysteria2、sing-box、naiveproxy、mieru、shadowquic工具至最新版，更新ip更新地址。
 - 更新Chrome 135 集合版，更新clash.meta、hysteria2、sing-box、naiveproxy、mieru、shadowquic工具至最新版，更新ip更新地址。
 - 更新Chrome 109 集合版，更新clash.meta、sing-box、 hysteria2、mieru工具至最新版，更新ip更新地址。
