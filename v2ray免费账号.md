@@ -140,7 +140,7 @@ vmess://ew0KICAidiI6ICIyIiwNCiAgInBzIjogInZtZXNzLXdzLWlwdjYiLA0KICAiYWRkIjogIjIw
 | Port（端口）       | 18271|
 | Password（密码）     | github.com/Alvin9999-newpac/fanqiang |
 | TLS（传输层安全）   | tls                           |
-| SNI (serverName)   |    hy2.313186.xyz           |
+| SNI (serverName)   |  clash-ip1.934618.xyz       |
 | Alpn | h3                            |
 | AllowInsecure （跳过证书验证） | false|
 
