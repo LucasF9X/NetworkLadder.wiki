@@ -143,7 +143,7 @@ vmess://ew0KICAidiI6ICIyIiwNCiAgInBzIjogInZtZXNzLXdzLWlwdjYiLA0KICAiYWRkIjogIjIw
 | Alpn | h3                            |
 | AllowInsecure （跳过证书验证） | true|
 
-**节点3（hysteria2）一键导入链接**
+**节点3（anytls）一键导入链接**
 
 ```bash
 anytls://github.com%2FAlvin9999-newpac%2Ffanqiang@62.210.7.112:55770?security=tls&sni=bing.com&allowInsecure=1&type=tcp#github-anytls
