@@ -43,7 +43,7 @@
 
 **如果访问YouTube视频想获得更快的速度，推荐**[云帆机场](https://github.com/Alvin9999-newpac/fanqiang/wiki/%E4%BA%91%E5%B8%86%E6%9C%BA%E5%9C%BA) 
 
-VLESS-Reality、Hysteria2、TUIC、AnyTLS多协议抗封锁强、多地区专线优化，一次订阅，全平台通用。支持 Windows/MAC/iOS/安卓/Linux/路由器等各平台高速翻墙，解锁大多数流媒体（Netflix、TVB、HKTV、ViuTV等），1080P高清视频、4K高清视频秒开，超低延迟。AI高级解锁套餐，ip纯净度很高，可稳定访问ChatGPT / Claude / Gemini 等AI网站。
+VLESS-Reality、Hysteria2、TUIC、AnyTLS多协议抗封锁强、多地区专线优化，一次订阅，全平台通用。支持 Windows/MAC/iOS/安卓/Linux/路由器等各平台高速翻墙，解锁大多数流媒体（Netflix、TVB、HKTV、ViuTV等），1080P高清视频、4K高清视频秒开，超低延迟。AI高级解锁套餐，ip纯净度很高，可稳定访问ChatGPT / Claude / Gemini 等AI网站。节点位置包括韩国、日本、香港、台湾、美国、新加坡等地区，节点总数100+，最低9.9元/月。
 
 
 ***
