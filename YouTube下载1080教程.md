@@ -6,7 +6,7 @@
 - 大多数网站可支持下载1080p、2k、4k清晰度视频
 - 高清晰视频播放器推荐PotPlayer
 
-**如果访问YouTube视频想获得更快的速度，或稳定访问AI网站，推荐**[云帆机场](https://github.com/Alvin9999-newpac/fanqiang/wiki/%E4%BA%91%E5%B8%86%E6%9C%BA%E5%9C%BA) 
+**如果想获得更快的访问YouTube的速度，或稳定访问AI网站，推荐**[云帆机场](https://github.com/Alvin9999-newpac/fanqiang/wiki/%E4%BA%91%E5%B8%86%E6%9C%BA%E5%9C%BA) 
 
 ***
 
